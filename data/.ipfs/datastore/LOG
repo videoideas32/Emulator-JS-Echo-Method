@@ -1,0 +1,90 @@
+=============== Oct 24, 2025 (UTC) ===============
+17:04:46.915007 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+17:04:46.954637 db@open opening
+17:04:46.955358 version@stat F·[] S·0B[] Sc·[]
+17:04:46.957453 db@janitor F·2 G·0
+17:04:46.957536 db@open done T·2.858172ms
+17:04:46.976571 db@close closing
+17:04:46.976621 db@close done T·48.451µs
+=============== Oct 24, 2025 (UTC) ===============
+17:04:47.310019 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+17:04:47.310189 version@stat F·[] S·0B[] Sc·[]
+17:04:47.310220 db@open opening
+17:04:47.310274 journal@recovery F·1
+17:04:47.310866 journal@recovery recovering @1
+17:04:47.364421 memdb@flush created L0@2 N·6 S·1KiB "/F5..PUY,v6":"/pi..rty,v1"
+17:04:47.365021 version@stat F·[1] S·1KiB[1KiB] Sc·[0.25]
+17:04:47.553976 db@janitor F·3 G·0
+17:04:47.554021 db@open done T·243.78473ms
+17:15:29.038307 db@close closing
+17:15:29.038595 db@close done T·259.354µs
+=============== Oct 24, 2025 (UTC) ===============
+17:15:33.715734 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+17:15:33.716870 version@stat F·[1] S·1KiB[1KiB] Sc·[0.25]
+17:15:33.716915 db@open opening
+17:15:33.716991 journal@recovery F·1
+17:15:33.717969 journal@recovery recovering @3
+17:15:34.031936 memdb@flush created L0@5 N·1332 S·102KiB "/F5..PUY,v488":"/pr..35G,v835"
+17:15:34.032227 version@stat F·[2] S·103KiB[103KiB] Sc·[0.50]
+17:15:34.058164 db@janitor F·4 G·0
+17:15:34.058266 db@open done T·341.33347ms
+=============== Oct 25, 2025 (UTC) ===============
+23:07:48.109165 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+23:07:48.166162 version@stat F·[2] S·103KiB[103KiB] Sc·[0.50]
+23:07:48.166632 db@open opening
+23:07:48.166882 journal@recovery F·1
+23:07:48.167584 journal@recovery recovering @6
+23:07:48.206493 memdb@flush created L0@8 N·277 S·22KiB "/F5..PUY,v1587":"/pr..35G,v1603"
+23:07:48.206856 version@stat F·[3] S·125KiB[125KiB] Sc·[0.75]
+23:07:48.280217 db@janitor F·5 G·0
+23:07:48.280374 db@open done T·113.714505ms
+23:08:39.045146 db@close closing
+23:08:39.045236 db@close done T·66.153µs
+=============== Oct 25, 2025 (UTC) ===============
+23:08:43.302907 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+23:08:43.305795 version@stat F·[3] S·125KiB[125KiB] Sc·[0.75]
+23:08:43.305931 db@open opening
+23:08:43.306122 journal@recovery F·1
+23:08:43.306713 journal@recovery recovering @9
+23:08:43.314805 memdb@flush created L0@11 N·1 S·3KiB "/lo..ers,v1619":"/lo..ers,v1619"
+23:08:43.319899 version@stat F·[4] S·129KiB[129KiB] Sc·[1.00]
+23:08:43.332361 db@janitor F·6 G·0
+23:08:43.332504 db@open done T·26.451193ms
+23:08:43.332614 table@compaction L0·4 -> L1·0 S·129KiB Q·1620
+23:08:43.344941 table@build created L1@14 N·604 S·72KiB "/F5..PUY,v1587":"/pr..35G,v1603"
+23:08:43.345086 version@stat F·[0 1] S·72KiB[0B 72KiB] Sc·[0.00 0.00]
+23:08:43.347463 table@compaction committed F-3 S-57KiB Ke·0 D·1012 T·14.691592ms
+23:08:43.347751 table@remove removed @8
+23:08:43.348026 table@remove removed @5
+23:08:43.348282 table@remove removed @2
+=============== Oct 27, 2025 (UTC) ===============
+15:19:34.868434 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+15:19:34.925659 version@stat F·[0 1] S·72KiB[0B 72KiB] Sc·[0.00 0.00]
+15:19:34.925950 db@open opening
+15:19:34.926348 journal@recovery F·1
+15:19:34.926793 journal@recovery recovering @12
+15:19:34.995683 memdb@flush created L0@15 N·3 S·4KiB "/F5..PUY,v1623":"/lo..ers,v1621"
+15:19:34.996179 version@stat F·[1 1] S·77KiB[4KiB 72KiB] Sc·[0.25 0.00]
+15:19:35.043875 db@janitor F·5 G·1
+15:19:35.043906 db@janitor removing table-11
+15:19:35.043991 db@open done T·117.981191ms
+=============== Oct 27, 2025 (UTC) ===============
+15:30:22.570221 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+15:30:22.576640 version@stat F·[1 1] S·77KiB[4KiB 72KiB] Sc·[0.25 0.00]
+15:30:22.576686 db@open opening
+15:30:22.577327 journal@recovery F·1
+15:30:22.578102 journal@recovery recovering @16
+15:30:22.606384 memdb@flush created L0@18 N·3 S·6KiB "/F5..PUY,v1627":"/lo..ers,v1625"
+15:30:22.607149 version@stat F·[2 1] S·83KiB[11KiB 72KiB] Sc·[0.50 0.00]
+15:30:22.676569 db@janitor F·5 G·0
+15:30:22.677008 db@open done T·100.305588ms
+=============== Oct 27, 2025 (UTC) ===============
+15:31:50.575899 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+15:31:50.578472 version@stat F·[2 1] S·83KiB[11KiB 72KiB] Sc·[0.50 0.00]
+15:31:50.578615 db@open opening
+15:31:50.578797 journal@recovery F·1
+15:31:50.579320 journal@recovery recovering @19
+15:31:50.623141 memdb@flush created L0@21 N·1 S·5KiB "/lo..ers,v1629":"/lo..ers,v1629"
+15:31:50.623418 version@stat F·[3 1] S·88KiB[16KiB 72KiB] Sc·[0.75 0.00]
+15:31:50.675079 db@janitor F·6 G·0
+15:31:50.675122 db@open done T·96.386803ms
